@@ -29,8 +29,8 @@ into a chat.
 
 In **Authentication > URL Configuration**
 ([live](https://supabase.com/dashboard/project/jwgbgdwrtubzirmzandx/auth/url-configuration)),
-set **Site URL** to the live address and add that address followed by `/**` as a
-redirect URL. If this is wrong, people land on the wrong page after Google.
+set **Site URL** to `https://mma-picks.vercel.app` and add
+`https://mma-picks.vercel.app/**` as a redirect URL. If this is wrong, people land on the wrong page after Google.
 
 ## Vercel
 
